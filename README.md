@@ -31,8 +31,8 @@ End-to-end retail sales and profitability analysis to find what drives profit an
 ![Customer and Discount](Dashboards/Tableau_03_customer_discount_dashboard.png)
 
 ## Files
-- `sql_queries/`: all SQL queries
-- `Superstore_Sales_Report.pdf`: full report with results and business implications
+- [sql_queries]: all SQL queries
+- [Superstore_Sales_Report.pdf](https://github.com/DaminiChandel/Sample-Superstore-Sales-Analysis/blob/main/Superstore_Sales_Report.pdf): full report with results and business implications
 
 ## Author
 Damini Chandel | [LinkedIn](https://www.linkedin.com/in/damini-chandel-506027454?utm_source=share_via&utm_content=profile&utm_medium=member_ios) 
