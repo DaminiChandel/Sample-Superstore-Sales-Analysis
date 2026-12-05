@@ -26,9 +26,9 @@ End-to-end retail sales and profitability analysis to find what drives profit an
 [View on Tableau Public
 (https://public.tableau.com/app/profile/damini.chandel/viz/superstore_sales_dashboard_17961780363820/productgeography)
 
-![Sales Overview](Dashboards/FILE_NAME_1.png)
-![Product and Geography](Dashboards/FILE_NAME_2.png)
-![Customer and Discount](Dashboards/FILE_NAME_3.png)
+![Sales Overview](Dashboards/Tableau_01_sales_overview_dashboard.png)
+![Product and Geography](Dashboards/Tableau_02_product_geography_dashboard.png)
+![Customer and Discount](Dashboards/Tableau_03_customer_discount_dashboard.png)
 
 ## Files
 - `sql_queries/`: all SQL queries
